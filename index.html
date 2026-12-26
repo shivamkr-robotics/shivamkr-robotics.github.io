@@ -622,9 +622,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
         <span class="award">★ Best Robot Design Award · 4th overall</span>
       </article>
       <article class="build">
-        <div class="row mono"><span class="cat">Space</span><span>2026–27</span></div>
-        <h3>CanSat 2027, Team MetalHawk</h3>
-        <p>Release mechanisms for the PocketQube and its solar panels, including nichrome burn-wire circuits. Built the PDR decks.</p>
+        <div class="row mono"><span class="cat">Space</span><span>Aug–Nov 2026</span></div>
+        <h3>CanSat 2027 design study</h3>
+        <p>Design-stage work with DTU ALTAIR on the AAS CanSat 2027 mission: release mechanisms for the PocketQube and its solar panels, and early parachute drop tests. The team was not selected to compete.</p>
       </article>
       <article class="build">
         <div class="row mono"><span class="cat">Simulation</span><span>Jul 2026</span></div>
@@ -1064,7 +1064,7 @@ demoInits.tx = function(st){
 /* =================== TOOLKIT =================== */
 (function(){
   const P={iroc:['IRoC-U drone','#iroc'],mine:['MineGuard','#mineguard'],tx:['Technoxian robots','#technoxian'],ring:['Smart ring','#ring'],
-    combat:['Delhi Robotics League robot','#builds-combat'],cansat:['CanSat 2027','#builds-cansat'],nxp:['NXP Cup sim stack','#builds-nxp'],octo:['Host Octopus robot','#builds-octo'],fusion:['Fusion 360 automation','#builds-fusion']};
+    combat:['Delhi Robotics League robot','#builds-combat'],cansat:['CanSat 2027 design study','#builds-cansat'],nxp:['NXP Cup sim stack','#builds-nxp'],octo:['Host Octopus robot','#builds-octo'],fusion:['Fusion 360 automation','#builds-fusion']};
   const G=[
     ['Design & fabrication',[['Fusion 360',['iroc','tx','combat','cansat'],'Landing gear, base station, chassis and mechanisms.'],['3D printing',['iroc','mine','tx'],'Node enclosures, base station parts, race car chassis.'],['Fusion 360 API',['fusion'],'Python scripts that generate CAD geometry.'],['SolidWorks',[],'Learning now.',1],['Ansys CFD',[],'Learning now, for UAV aerodynamics.',1]]],
     ['Embedded',[['ESP32',['mine','tx','ring','octo'],'My default microcontroller for sensing, motor control and BLE.'],['LoRa · ESP-NOW',['mine'],'Four-node mesh bridged to a LoRa gateway.'],['BLE HID · NimBLE',['ring'],'The ring shows up as a standard Bluetooth mouse.'],['Sensor bring-up',['mine','ring','iroc'],'Tilt, flex, IMU, optical flow and stereo cameras.'],['Motor drivers',['tx'],'BTS7960 and TB6612FNG at 20 kHz PWM.'],['STM32',[],'Learning now.',1]]],
